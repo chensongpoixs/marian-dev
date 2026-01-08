@@ -1,27 +1,26 @@
-Marian
+**Marian**
 ======
 
 [![Ubuntu](https://github.com/marian-nmt/marian-dev/actions/workflows/ubuntu.yml/badge.svg)](https://github.com/marian-nmt/marian-dev/actions/workflows/ubuntu.yml)
 [![Windows](https://github.com/marian-nmt/marian-dev/actions/workflows/windows.yml/badge.svg)](https://github.com/marian-nmt/marian-dev/actions/workflows/windows.yml)
 [![MacOS](https://github.com/marian-nmt/marian-dev/actions/workflows/macos.yml/badge.svg)](https://github.com/marian-nmt/marian-dev/actions/workflows/macos.yml)
-[![Latest release](https://img.shields.io/github/release/marian-nmt/marian.svg?label=release)](https://github.com/marian-nmt/marian/releases)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE.md)
+[![最新版本](https://img.shields.io/github/release/marian-nmt/marian.svg?label=release)](https://github.com/marian-nmt/marian/releases)
+[![许可证：MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE.md)
 [![Twitter](https://img.shields.io/twitter/follow/marian_nmt.svg?style=social)](https://twitter.com/intent/follow?screen_name=marian_nmt)
 
-*Marian* is an efficient Neural Machine Translation framework written in pure
-C++ with minimal dependencies.
+*Marian* 是一个高效的神经机器翻译框架，采用纯 C++ 编写，具有最少的依赖项。
 
-Named in honour of Marian Rejewski, a Polish mathematician and cryptologist.
+命名旨在纪念波兰数学家和密码学家 Marian Rejewski。
 
-Main features:
+主要特性：
 
-- Efficient pure C++ implementation
-- Fast multi-GPU training and GPU/CPU translation
-- State-of-the-art NMT architectures: deep RNN and transformer
-- Permissive open source license (MIT)
-- [more detail...](https://marian-nmt.github.io/features)
+-   高效的纯 C++ 实现
+-   快速的多 GPU 训练和 GPU/CPU 翻译
+-   最先进的 NMT 架构：深度 RNN 和 Transformer
+-   宽松的开源许可证（MIT）
+-   [更多细节...](https://marian-nmt.github.io/features)
 
-If you use this, please cite:
+如使用本项目，请引用：
 
 Marcin Junczys-Dowmunt, Roman Grundkiewicz, Tomasz Dwojak, Hieu Hoang, Kenneth
 Heafield, Tom Neckermann, Frank Seide, Ulrich Germann, Alham Fikri Aji, Nikolay
@@ -46,33 +45,26 @@ Machine Translation in C++ (http://www.aclweb.org/anthology/P18-4020)
 
 ## Amun
 
-The handwritten decoder for RNN models compatible with Marian and Nematus has
-been superseded by the Marian decoder. The code is available in a separate
-repository: https://github.com/marian-nmt/amun
+与 Marian 和 Nematus 兼容的、用于 RNN 模型的手写解码器已被 Marian 解码器取代。其代码可在单独的代码库中找到：https://github.com/marian-nmt/amun
 
-## Website
+## 网站
 
-More information on https://marian-nmt.github.io
+更多信息请访问：https://marian-nmt.github.io
 
-- [Quick start](https://marian-nmt.github.io/quickstart)
-- [Installation and usage documentation](https://marian-nmt.github.io/docs)
-- [Usage examples](https://marian-nmt.github.io/examples)
+-   [快速开始](https://marian-nmt.github.io/quickstart)
+-   [安装和使用文档](https://marian-nmt.github.io/docs)
+-   [使用示例](https://marian-nmt.github.io/examples)
 
-## Acknowledgements
+## 致谢
 
-The development of Marian received funding from the European Union's
-_Horizon 2020 Research and Innovation Programme_ under grant agreements
+Marian 的开发获得了欧盟《地平线2020研究与创新计划》的资助，资助协议编号分别为
 688139 ([SUMMA](http://www.summa-project.eu); 2016-2019),
 645487 ([Modern MT](http://www.modernmt.eu); 2015-2017),
 644333 ([TraMOOC](http://tramooc.eu/); 2015-2017),
 644402 ([HiML](http://www.himl.eu/); 2015-2017),
 825303 ([Bergamot](https://browser.mt/); 2019-2021),
-the European Union's Connecting Europe Facility project
-2019-EU-IA-0045 ([User-focused Marian](https://marian-project.eu); 2020-2022),
-the Amazon Academic Research Awards program,
-the World Intellectual Property Organization,
-and is based upon work supported in part by the Office of the Director of
-National Intelligence (ODNI), Intelligence Advanced Research Projects Activity
-(IARPA), via contract #FA8650-17-C-9117.
+以及欧盟互联欧洲基金项目
+2019-EU-IA-0045 ([User-focused Marian](https://marian-project.eu); 2020-2022)。
+此外，还获得了亚马逊学术研究奖项计划、世界知识产权组织的支持，并部分基于美国国家情报总监办公室（ODNI）和情报高级研究计划局（IARPA）通过合同 #FA8650-17-C-9117 支持的工作。
 
-This software contains source code provided by NVIDIA Corporation.
+本软件包含由 NVIDIA Corporation 提供的源代码。
